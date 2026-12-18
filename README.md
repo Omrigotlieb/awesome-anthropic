@@ -142,6 +142,7 @@ Human-curated, automation-assisted. The goal is simple: help builders find the b
 - [Haystack + Claude](https://haystack.deepset.ai/integrations/anthropic-claude) - Claude in Haystack pipelines.
 - [aisuite](https://github.com/andrewyng/aisuite) - Unified interface to Claude and other LLMs.
 - [litellm](https://github.com/BerriAI/litellm) - Universal LLM proxy supporting Claude.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted Anthropic-compatible AI API gateway with key-pool failover and prepaid usage billing.
 - [Vercel AI SDK](https://sdk.vercel.ai/providers/ai-sdk-providers/anthropic) - Claude in the Vercel AI SDK.
 
 ---
