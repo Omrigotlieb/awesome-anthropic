@@ -300,6 +300,7 @@ MCP is Anthropic's open protocol for connecting AI assistants to data sources an
 - [Anthropic Courses on GitHub](https://github.com/anthropics/courses) - Official free courses by Anthropic.
 - [Claude and the Claude API – Beginner's Course](https://www.deeplearning.ai/short-courses/anthropic-claude/) - Short course on DeepLearning.AI.
 - [Multi AI Agent Systems with crewAI](https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/) - Building agents using Claude.
+- [claudecerts.ai](https://claudecerts.ai/) - Free study guides for the five Claude certification exams.
 
 ---
 
