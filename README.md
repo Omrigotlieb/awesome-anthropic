@@ -165,6 +165,7 @@ MCP is Anthropic's open protocol for connecting AI assistants to data sources an
 - [mcp-server-postgres](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres) - PostgreSQL MCP server.
 - [mcp-server-filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Filesystem MCP server.
 - [mcp-server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - Web search MCP server.
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Local MCP server for Claude Desktop to inspect measurements of a model response and their provenance.
 
 ### MCP Tools
 
